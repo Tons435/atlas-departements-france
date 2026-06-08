@@ -1,0 +1,46 @@
+
+
+#map {height: 500px;
+    width: 100%; }
+	
+#section_container {
+    overflow: hidden;
+    margin-top: 1em;
+}
+
+#column1 {
+    float: left;
+    width: 400px;
+    padding: 10px;
+}
+
+#column2 {
+    float: left;
+    padding: 10px;
+}
+
+#map {
+    width: 900px;
+    height: 700px;
+}
+
+textarea {
+    width: 100%;
+    font-family: monospace;
+    font-size: 13px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #185FA5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    width: 100%;
+}
